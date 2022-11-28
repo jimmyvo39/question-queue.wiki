@@ -5,7 +5,7 @@ Welcome to the question-queue wiki!
 [Question Queue Live]()
 
 + [Feature List](https://github.com/jimmyvo39/question-queue/wiki/feature-list)
-+ [Schema]()
++ [Schema](https://github.com/jimmyvo39/question-queue/wiki/Schema)
 + [Sample State]()
 + [Frontend routes and components]()
 + [Backend routes]()
