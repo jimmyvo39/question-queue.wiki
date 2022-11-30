@@ -28,7 +28,7 @@
     + profileComponent
     + questionIndex
         + questionIndexItem
-+ /comments/new
-    + commentForm
-+ /comments/:commentId/edit
-    + commentForm
++ /answer/new
+    + answerForm
++ /comments/:answerId/edit
+    + answerForm
