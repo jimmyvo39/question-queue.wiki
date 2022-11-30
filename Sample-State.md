@@ -72,7 +72,7 @@
             3333: {
                 id: 3333,
                 voterId: 3,
-                answerID: 3333,
+                answerID: 333,
                 voteValue: 1,
             },
         }
