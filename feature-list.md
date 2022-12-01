@@ -10,11 +10,14 @@ Question Queue, a [StackOverflow](https://stackoverflow.com/) clone, is an appli
 + select features are limited to log-in status
 
 ### 3. Questions (2 days)
++ full CRUD functionality
 + logged-in users can create/update/delete questions
-+ any user can read questions
++ any user can read questions'
+
 
 
 ### 4. Answers (2 days)
++ full CRUD functionality
 + logged-in users can create/update/delete answers
 + any user can read answers
 
